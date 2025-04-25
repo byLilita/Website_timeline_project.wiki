@@ -34,21 +34,70 @@ Assign to a team member if applicable.
 Add a due date and label (e.g., "High Priority").
 
 🔄 Move Tasks Through Phases
-Drag the card to the next column as the task progresses through the timeline. Each card should reflect:
+Drag the card to the next column as the task progresses through the timeline. 
+Each card should reflect:
+* Who’s responsible
+* Status updates in the comments
+* Any blockers or dependencies
 
-Who’s responsible
+### Work Activities
 
-Status updates in the comments
+Here’s a breakdown of typical tasks per phase:
 
-Any blockers or dependencies
+**Discovery & Kickoff**
+* Define project goals
 
-🏷 Use Labels
-Client Review
+* Collect brand assets
 
-In Progress
+* Review competitor sites
 
-Waiting on Feedback
+* Document site structure (sitemap)
 
-Blocked
+**Design Phase**
+* Create wireframes
 
-These help categorize and filter work effectively.
+* Develop UI mockups
+
+* Conduct client design reviews
+
+* Finalize responsive designs
+
+**Development**
+* Build front-end pages
+
+* Integrate CMS (e.g., WordPress, Webflow)
+
+* Optimize images and assets
+
+* Conduct functional QA testing
+
+**Launch Prep**
+* Final cross-browser/device testing
+
+* Set up hosting and domain
+
+* Perform SEO & performance audits
+
+* Provide CMS training to client
+
+**Live Site**
+* Deploy website to production
+
+* Confirm functionality and speed
+
+* Monitor analytics
+
+* Gather post-launch feedback
+
+**Archive**
+* Move completed tasks here
+
+* Store reference issues for future maintenance
+
+### Customizing for Your Client
+Rename the Project: Change “[Client name]” to your actual client’s name.
+
+Set Milestones: Add deadlines for key events (e.g., design sign-off, beta launch).
+
+Link to Repos or Docs: Add related resources for easier access.
+

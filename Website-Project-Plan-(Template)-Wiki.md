@@ -46,6 +46,10 @@ Each card should reflect:
 * Status updates in the comments
 * Any blockers or dependencies
 
+
+***
+
+
 ### Work Activities
 
 Here’s a breakdown of typical tasks per phase:

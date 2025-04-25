@@ -1,4 +1,4 @@
-# Welcome to the Website_timeline_project Wiki! from By Lilita 
+# Welcome to the Website_timeline_project Wiki! - By Lilita 
 
 This wiki is your go-to guide for managing website development projects using the GitHub Project template.
 

@@ -4,6 +4,9 @@ This template is designed for digital agencies or freelancers managing website p
 
 Use Case: Great for website redesigns, new site builds, or multi-phase client website rollouts.
 
+***
+
+
 ### Project Timeline Structure
 
 The board is divided into sequential columns reflecting the lifecycle of a website build:
@@ -19,6 +22,9 @@ The board is divided into sequential columns reflecting the lifecycle of a websi
 5. Live Site – Launch tasks, post-launch QA, feedback
 
 6. Archive – Completed tasks for record keeping
+
+
+***
 
 ### How to Use
 
@@ -93,6 +99,10 @@ Here’s a breakdown of typical tasks per phase:
 * Move completed tasks here
 
 * Store reference issues for future maintenance
+
+
+***
+
 
 ### Customizing for Your Client
 Rename the Project: Change “[Client name]” to your actual client’s name.
